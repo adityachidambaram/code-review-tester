@@ -1,4 +1,4 @@
-setU = input("set a username: \n")
-setP = input("set a password: \n")
-
-print(setU, setP)
+def login(username, password):
+    if username == "admin" and password == "password":
+        return True
+    return False
